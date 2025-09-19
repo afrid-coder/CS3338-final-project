@@ -1,0 +1,7 @@
+*.log
+docs/User_Manual/
+*-*.txt
+src/styles.css
+docs/Software_Requirement_Specification/*[!final].docx
+docs/Software_Design_Document/*[!final].docx
+**/README.md
